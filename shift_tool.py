@@ -10,4 +10,5 @@ import pyperclip
 import os
 import win32com.client as com
 
+print("なんでだろう")
 print(os.getcwd())
